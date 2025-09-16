@@ -1,0 +1,110 @@
+/* ==== Reset & Base ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  background: #f9fafb;
+  color: #222;
+  padding: 1.5rem;
+}
+
+/* ==== Headings ==== */
+h1 {
+  font-size: 1.6rem;
+  color: teal;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 1rem 0 .5rem;
+}
+
+/* ==== Forms ==== */
+form {
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: .6rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: .5rem .6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: .3rem;
+}
+
+input[type="submit"],
+button,
+a.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .6rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #e63946, #c12e39);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .2s;
+}
+input[type="submit"]:hover,
+a.btn:hover {
+  filter: brightness(1.1);
+}
+
+/* ==== Tables ==== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  background: #fff;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: .6rem .8rem;
+  text-align: left;
+}
+
+th {
+  background: #f1f5f9;
+  font-weight: bold;
+}
+
+/* ==== Links ==== */
+a {
+  color: teal;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ==== Utility classes ==== */
+.text-center { text-align: center; }
+.mt-1 { margin-top: 1rem; }
+.mb-1 { margin-bottom: 1rem; }
